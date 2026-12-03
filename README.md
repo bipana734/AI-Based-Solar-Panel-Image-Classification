@@ -56,7 +56,7 @@ The model is evaluated using a confusion matrix and performance metrics to under
 ### Confusion Matrix
 
 ![Confusion Matrix](confusion_matrix_test.png)
-![Confusion Matrix](confusion_matrix_test.png))
+![Confusion Matrix](confusion_matrix_val.png)
 
 ## How to Run the Project
 
