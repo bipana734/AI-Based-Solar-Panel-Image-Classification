@@ -31,7 +31,7 @@ The architecture diagram illustrates the structure and main components of the im
 
 The flowchart represents the overall workflow, from preparing the image dataset to training and evaluating the classification model.
 
-![Project Flowchart](flowchart.png)
+![View Project Flowchart (PDF)](flowchart.pdf)
 
 ## Project Structure
 
