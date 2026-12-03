@@ -25,7 +25,7 @@ A Convolutional Neural Network (CNN) approach with **MobileNetV2** is used to tr
 
 The architecture diagram illustrates the structure and main components of the image classification model.
 
-![Model Architecture](architecture.png)
+![View architecture(PDF)](architecture.pdf)
 
 ## Project Workflow
 
